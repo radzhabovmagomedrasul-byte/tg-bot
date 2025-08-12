@@ -1,0 +1,56 @@
+/* Дополнительные стили для приложения */
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 18px;
+  color: var(--tg-theme-text-color, #000000);
+}
+
+.app-header {
+  background: var(--tg-theme-bg-color, #ffffff);
+  color: var(--tg-theme-text-color, #000000);
+}
+
+/* Адаптация для Telegram Mini App */
+@media (max-width: 480px) {
+  .twa-container {
+    padding: 12px;
+  }
+  
+  .app-header {
+    padding: 16px;
+  }
+  
+  .app-header h1 {
+    font-size: 20px;
+  }
+}
+
+/* Улучшения для темной темы */
+@media (prefers-color-scheme: dark) {
+  .bg-gray-50 {
+    background-color: var(--tg-theme-bg-color, #1a1a1a);
+  }
+  
+  .bg-white {
+    background-color: var(--tg-theme-secondary-bg-color, #2a2a2a);
+  }
+  
+  .text-gray-900 {
+    color: var(--tg-theme-text-color, #ffffff);
+  }
+  
+  .text-gray-600 {
+    color: var(--tg-theme-hint-color, #cccccc);
+  }
+  
+  .border-gray-100 {
+    border-color: var(--tg-theme-hint-color, #444444);
+  }
+}
+
+
+
